@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="ConsoleCalculator:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/ConsoleCalculator_jar</output-path>
+    <root id="archive" name="ConsoleCalculator.jar">
+      <element id="module-output" name="ConsoleCalculator" />
+    </root>
+  </artifact>
+</component>
